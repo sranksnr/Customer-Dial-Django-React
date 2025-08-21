@@ -1,0 +1,1 @@
+# Commercial Terms Django app 
